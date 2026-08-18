@@ -12,4 +12,4 @@ Responsive Web Design
 
 <h2> Preview </h2>
 
-![] /
+![Amazon Clone Preview](ekran.gif)
